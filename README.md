@@ -41,3 +41,47 @@ cd ARKHE-ZERO
 npm install
 node scripts/generate-and-verify-vectors.mjs --verify-only
 node scripts/verify-vc.mjs && node scripts/verify-audit-report.mjs
+
+Verificador en vivo
+
+Usa tus vectores públicos. Sin instalar nada.
+
+Verificar ahora
+
+Governance: PCS-51-49 51/49
+Merkle: c97d0e69cb2f3234...
+Legal: NO_EMITIDA (sin humo)
+
+Cómo funciona
+
+Canonización: Tu JSON se convierte a forma canónica RFC 8785. Mismo contenido = mismo hash, siempre.
+Sello: Se calcula SHA-256 del contenido canónico.
+Firma Híbrida: Se firma con Ed25519 (clásica, rápida) + ML-DSA-65 (post-cuántica, NIST FIPS 204).
+Verificación: Cualquiera puede verificar el sello, la VC y el reporte de auditoría sin confiar en ti.
+
+Especificación
+
+Schema PCS v1 — Ver en /spec
+Vector válido — Ver en /vectors
+VC válida — Verifiable Credential
+Reporte auditable — Ver en /audit
+llms.txt — Para que la IA entienda el protocolo
+
+Para quién es
+
+Creadores: Que quieren probar que su obra es 51% suya.
+Empresas: Que usan IA y necesitan trazabilidad para auditoría.
+Auditores: Que necesitan verificar sin depender de un tercero.
+
+Roadmap
+
+[x] PCS-51-49 v1 + vectores públicos
+[x] Firma híbrida Ed25519 + ML-DSA-65
+[ ] Timestamp RFC 3161 con PSC NOM-151 (fecha cierta)
+[ ] Conexión e.firma / certificado cualificado
+[ ] Dashboard de verificación
+
+Autor
+
+Marco Antonio Rojas Valdovinos
+Spec: CC-BY-4.0 • Código: Apache-2.0
