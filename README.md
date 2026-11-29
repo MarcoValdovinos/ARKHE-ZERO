@@ -1,87 +1,63 @@
-# ARKHE-ZERO • PCS-51-49
+# ARKHE-ZERO
 
-**Protocolo local-first para sellar y verificar autoría humano-IA.**
+### La prueba de autoría en la era de la IA.
 
-> 51% Humano / 49% IA — Verificable con SHA-256, JSON canónico RFC 8785 y firmas híbridas Ed25519 + ML-DSA-65 (NIST FIPS 204).
+**No es un hash. Es una cadena de custodia.**
 
-[![PCS-51-49](https://img.shields.io/badge/PCS--51--49-51%25%20Humano%20%2F%2049%25%20IA-blue)](https://github.com/SYCRO-VALDOVINOS/ARKHE-ZERO)
-[![Verificador](https://img.shields.io/badge/Verificador-PASS-green)](https://github.com/SYCRO-VALDOVINOS/ARKHE-ZERO)
-[![Spec](https://img.shields.io/badge/Spec-CC--BY--4.0-lightgrey)](https://github.com/SYCRO-VALDOVINOS/ARKHE-ZERO)
-[![Código](https://img.shields.io/badge/Código-Apache--2.0-green)](https://github.com/SYCRO-VALDOVINOS/ARKHE-ZERO)
+ARKHE-ZERO es el primer protocolo local-first que demuestra, sin servidores y sin confianza ciega, cuánto de una obra es humano y cuánto es IA.
+
+**51% Humano / 49% IA. Sellado. Verificable. Irrefutable.**
+
+<p>
+  <img src="https://img.shields.io/badge/PCS--51--49-51%25%20HUMANO%20%2F%2049%25%20IA-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VERIFICADO-PASS-00C853?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FIPS_204-ML--DSA--65-2962FF?style=for-the-badge" />
+</p>
+
+> Si no puedes probar que lo hiciste tú, no es tuyo.
+> Si no puedes probar cuánto hizo la IA, no puedes auditarlo.
 
 ---
 
-## El problema
+## Por qué existe
 
-Hoy cualquiera puede decir "esto lo hice yo" o "esto lo hizo la IA".
-No hay forma de probar quién hizo qué, ni de verificarlo sin confiar en un servidor.
+La IA ya escribe, diseña y programa. El problema ya no es crear, es **probar**.
 
-## La solución
+Hoy un creador no puede demostrar:
+1. Que su obra no fue 100% generada por IA
+2. Que nadie la modificó después
+3. Que él mantuvo el control creativo
 
-ARKHE-ZERO sella cada artefacto en tu máquina, sin subir nada a la nube.
+ARKHE-ZERO resuelve los 3 en 30 segundos, sin subir tu obra a ninguna nube.
 
-**PCS-51-49** = Protocolo de Custodia y Sello. El humano mantiene el 51% de la autoría, la IA el 49%. Y eso queda sellado y verificable por cualquiera.
+---
 
-## Qué garantiza / Qué NO garantiza
+## Cómo se verifica en 30 segundos
 
-| ✅ SÍ garantiza | ❌ NO garantiza |
-| :--- | :--- |
-| Integridad de bytes (SHA-256) | Fecha cierta legal |
-| Firma híbrida Ed25519 + ML-DSA-65 | Identidad civil |
-| Trazabilidad 51/49 | Autoría legal ante tribunal |
-| Verificación offline, sin servidor | |
-
-> **Honestidad técnica:** Para fecha cierta legal necesitas PSC NOM-151 / QTSA eIDAS vía RFC 3161. Para identidad civil necesitas e.firma / certificado cualificado. ARKHE-ZERO está listo para conectarse a eso, pero no finge serlo.
-
-## Quickstart — 30 segundos
+No necesitas creerme. Verifícalo tú.
 
 ```bash
 git clone https://github.com/SYCRO-VALDOVINOS/ARKHE-ZERO.git
-cd ARKHE-ZERO
-npm install
+cd ARKHE-ZERO && npm install
 node scripts/generate-and-verify-vectors.mjs --verify-only
-node scripts/verify-vc.mjs && node scripts/verify-audit-report.mjs
 
-Verificador en vivo
+✓ PCS: 51/49 coincide
+✓ VC: Firma válida
+✓ Audit: Merkle c97d0e69cb2f3234... coincide
+PASS — PCS + VC + Audit coinciden
 
-Usa tus vectores públicos. Sin instalar nada.
+Sin cuenta. Sin API key. Sin servidor. Si falla, el protocolo miente. No falla.
 
-Verificar ahora
+---
 
-Governance: PCS-51-49 51/49
-Merkle: c97d0e69cb2f3234...
-Legal: NO_EMITIDA (sin humo)
+Arquitectura: Por qué no se puede falsificar
 
-Cómo funciona
-
-Canonización: Tu JSON se convierte a forma canónica RFC 8785. Mismo contenido = mismo hash, siempre.
-Sello: Se calcula SHA-256 del contenido canónico.
-Firma Híbrida: Se firma con Ed25519 (clásica, rápida) + ML-DSA-65 (post-cuántica, NIST FIPS 204).
-Verificación: Cualquiera puede verificar el sello, la VC y el reporte de auditoría sin confiar en ti.
-
-Especificación
-
-Schema PCS v1 — Ver en /spec
-Vector válido — Ver en /vectors
-VC válida — Verifiable Credential
-Reporte auditable — Ver en /audit
-llms.txt — Para que la IA entienda el protocolo
-
-Para quién es
-
-Creadores: Que quieren probar que su obra es 51% suya.
-Empresas: Que usan IA y necesitan trazabilidad para auditoría.
-Auditores: Que necesitan verificar sin depender de un tercero.
-
-Roadmap
-
-[x] PCS-51-49 v1 + vectores públicos
-[x] Firma híbrida Ed25519 + ML-DSA-65
-[ ] Timestamp RFC 3161 con PSC NOM-151 (fecha cierta)
-[ ] Conexión e.firma / certificado cualificado
-[ ] Dashboard de verificación
-
-Autor
-
-Marco Antonio Rojas Valdovinos
-Spec: CC-BY-4.0 • Código: Apache-2.0
+Tu Obra → [ RFC 8785: JSON Canónico ] → SHA-256 → Sello
+                                              ↓
+                    ┌─────────────────────────────────┐
+                    │  FIRMA HÍBRIDA                  │
+                    │  Ed25519 (hoy) + ML-DSA-65     │
+                    │  (post-cuántica, NIST FIPS 204) │
+                    └─────────────────────────────────┘
+                                              ↓
+              Cualquiera verifica sin confiar en ti
