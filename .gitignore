@@ -1,0 +1,9 @@
+salida/clave_temporal.txt
+salida/version_completa*
+salida/version_completa.enc
+*.key
+*.rev
+__pycache__/
+*.pyc
+.github/workflows/*.log
+/tmp/
