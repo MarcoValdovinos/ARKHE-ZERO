@@ -1,0 +1,18 @@
+{
+  "name": "arkhe-zero",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "vectors": "node scripts/generate-and-verify-vectors.mjs",
+    "vectors:verify": "node scripts/generate-and-verify-vectors.mjs --verify-only",
+    "verify:py": "python packages/core/verify.py spec/test-vectors/pcs-v1-valid.json spec/test-vectors/pcs-v1-tampered.json",
+    "clean:dry": "bash scripts/cleanup-monorepo.sh --dry-run"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.8.0",
+    "@noble/hashes": "^1.7.0",
+    "@noble/post-quantum": "^0.4.0"
+  }
+}
