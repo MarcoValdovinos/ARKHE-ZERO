@@ -3,9 +3,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ARKHE-ZERO — PCS 51/49 | Sellado post-cuántico de autoría humano-IA</title>
 <meta name="description" content="Protocolo local-first para sellar y verificar autoría humano-IA (PCS 51/49) con SHA-256, RFC 8785, Ed25519 + ML-DSA-65 NIST FIPS 204, W3C VC 2.0 y reporte auditable EU AI Act Art. 50.">
-<link rel="canonical" href="https://sycro-valdovinos.github.io/ARKHE-ZERO/">
+<link rel="canonical" href="https://marcovaldovinos.github.io/ARKHE-ZERO/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ARKHE-ZERO","applicationCategory":"DeveloperApplication","operatingSystem":"Web","author":{"@type":"Person","name":"Marco Antonio Rojas Valdovinos"},"license":"https://www.apache.org/licenses/LICENSE-2.0","url":"https://sycro-valdovinos.github.io/ARKHE-ZERO/","description":"Local-first human-AI authorship provenance protocol PCS 51/49 with SHA-256, RFC 8785, Ed25519 + ML-DSA-65, W3C VC 2.0"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ARKHE-ZERO","applicationCategory":"DeveloperApplication","operatingSystem":"Web","author":{"@type":"Person","name":"Marco Antonio Rojas Valdovinos"},"license":"https://www.apache.org/licenses/LICENSE-2.0","url":"https://marcovaldovinos.github.io/ARKHE-ZERO/","description":"Local-first human-AI authorship provenance protocol PCS 51/49 with SHA-256, RFC 8785, Ed25519 + ML-DSA-65, W3C VC 2.0"}
 </script>
 <style>body{font-family:system-ui;max-width:820px;margin:0 auto;padding:24px;line-height:1.6}code{background:#eee;padding:2px 6px;border-radius:6px}.card{border:1px solid #ddd;border-radius:12px;padding:16px;margin:12px 0}.ok{color:#0a7}.badge{display:inline-block;background:#111;color:#fff;padding:4px 10px;border-radius:999px;font-size:12px}</style>
 </head><body>
@@ -13,7 +13,7 @@
 <h1>ARKHE-ZERO</h1>
 <p><b>Protocolo local-first para sellar y verificar autoría humano-IA</b> con SHA-256, JSON canónico RFC 8785 y firmas híbridas Ed25519 + ML-DSA-65 (NIST FIPS 204).</p>
 <div class="card"><b>Quickstart — 30 segundos</b><br>
-<code>git clone https://github.com/SYCRO-VALDOVINOS/ARKHE-ZERO.git</code><br>
+<code>git clone https://github.com/MarcoValdovinos/ARKHE-ZERO.git</code><br>
 <code>npm install</code><br>
 <code>node scripts/generate-and-verify-vectors.mjs --verify-only</code><br>
 <code>node scripts/verify-vc.mjs && node scripts/verify-audit-report.mjs</code>
@@ -25,17 +25,17 @@
 <div class="card"><b>Verificador en vivo (usa tus vectores públicos)</b><br>
 <button onclick="verify()">Verificar ahora</button><p id="out">Pulsa para verificar PCS + VC + Audit.</p></div>
 <div class="card"><b>Especificación</b><br>
-<a href="../spec/arkhe-pcs-v1.schema.json">Schema PCS v1</a> •
-<a href="../spec/test-vectors/pcs-v1-valid.json">Vector válido</a> •
-<a href="../spec/test-vectors/vc-v1-valid.json">VC válido</a> •
-<a href="../spec/test-vectors/audit-report-v1.json">Reporte auditable</a> •
-<a href="../llms.txt">llms.txt</a></div>
+<a href="./spec/arkhe-pcs-v1.schema.json">Schema PCS v1</a> •
+<a href="./spec/test-vectors/pcs-v1-valid.json">Vector válido</a> •
+<a href="./spec/test-vectors/vc-v1-valid.json">VC válido</a> •
+<a href="./spec/test-vectors/audit-report-v1.json">Reporte auditable</a> •
+<a href="./llms.txt">llms.txt</a></div>
 <p><small>Spec: CC-BY-4.0 • Código: Apache-2.0 • Autor: Marco Antonio Rojas Valdovinos</small></p>
 <script>
 async function verify(){
   const out=document.getElementById('out'); out.textContent='Verificando...';
   try{
-    const base='https://raw.githubusercontent.com/SYCRO-VALDOVINOS/ARKHE-ZERO/main/spec/test-vectors/';
+    const base='https://raw.githubusercontent.com/MarcoValdovinos/ARKHE-ZERO/main/spec/test-vectors/';
     const pcs=await (await fetch(base+'pcs-v1-valid.json')).json();
     const vc=await (await fetch(base+'vc-v1-valid.json')).json();
     const rep=await (await fetch(base+'audit-report-v1.json')).json();

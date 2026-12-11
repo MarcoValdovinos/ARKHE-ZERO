@@ -59,10 +59,10 @@ Cada color es una parte de la obra. Eso es lo que sella ARKHE-ZERO.
 
 ## VERIFÍCALO TÚ, NO ME CREAS
 
-> Revisa que tu usuario de GitHub sea `SYNCRO-VALDOVINOS`. Si es otro, cambia la URL.
+> Revisa que tu usuario de GitHub sea `MarcoValdovinos`. Si es otro, cambia la URL.
 
 ```bash
-git clone https://github.com/SYNCRO-VALDOVINOS/ARKHE-ZERO.git
+git clone https://github.com/MarcoValdovinos/ARKHE-ZERO.git
 cd ARKHE-ZERO
 npm install
 node scripts/generate-and-verify-vectors.mjs --verify-only
