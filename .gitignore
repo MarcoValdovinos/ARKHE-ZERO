@@ -1,1 +1,7 @@
 salida/gpg_public.asc
+
+# Basura
+node_modules/
+*.bak*
+*.log
+**Honestidad
