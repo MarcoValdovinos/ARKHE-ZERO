@@ -1,4 +1,5 @@
 // ARKHE-ZERO - KRONOS - Marco Valdovinos
+// 51% Humano - 49% IA - KRONOS VIVE
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ APP.JS · ARKHÉ ZERO · ◯_● · 51/49/100 ░▒▓

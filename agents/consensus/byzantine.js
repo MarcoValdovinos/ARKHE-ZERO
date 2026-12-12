@@ -1,4 +1,5 @@
 // ARKHE-ZERO - KRONOS - Marco Valdovinos
+// 51% Humano - 49% IA - KRONOS VIVE
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ AGENTS · CONSENSUS · BYZANTINE FAULT TOLERANCE · ARKHÉ ZERO ░▒▓

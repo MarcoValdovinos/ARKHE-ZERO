@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 import sys
 import json, hashlib, sys, pathlib
 def canonicalize(v):

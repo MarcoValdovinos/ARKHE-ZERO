@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 #!/usr/bin/env python3
 """Test de integridad del chain.log según ARKHE-chain-v1."""
 import hashlib, json, sys

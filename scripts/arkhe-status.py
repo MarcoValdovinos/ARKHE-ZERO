@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 #!/usr/bin/env python3
 """arkhe-status.py — Estado mínimo del nodo."""
 import socket

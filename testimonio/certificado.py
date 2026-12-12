@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 #!/usr/bin/env python3
 """Genera certificado HTML con las tres pruebas. Sin dependencias."""
 import sys, json, re

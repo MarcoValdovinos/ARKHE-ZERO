@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 #!/usr/bin/env python3
 import sys, re
 from pathlib import Path

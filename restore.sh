@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 #!/bin/bash
 # ARKHÉ ZERO · Restauración de respaldo
 GREEN='\033[0;32m'; GOLD='\033[0;33m'; NC='\033[0m'

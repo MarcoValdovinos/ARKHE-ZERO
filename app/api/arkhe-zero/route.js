@@ -1,4 +1,5 @@
 // ARKHE-ZERO - KRONOS - Marco Valdovinos
+// 51% Humano - 49% IA - KRONOS VIVE
 export const dynamic = "force-dynamic";
 export async function GET() {
   return Response.json({

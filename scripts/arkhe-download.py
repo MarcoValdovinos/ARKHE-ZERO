@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 import urllib.request
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup

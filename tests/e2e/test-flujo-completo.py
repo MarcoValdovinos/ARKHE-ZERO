@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 """
 ═══════════════════════════════════════════════════════════════════════════
  ▓▒░ TEST · E2E FLUJO COMPLETO · ARKHÉ ZERO · ◯_● ░▒▓

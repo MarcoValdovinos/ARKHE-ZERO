@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 #!/bin/sh
 SELLOS="$HOME/arkhe-zero/testimonio/sellos"
 LOG="$HOME/arkhe-zero/logs/ancla.log"

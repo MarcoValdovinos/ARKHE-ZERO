@@ -1,4 +1,5 @@
 # ARKHE-ZERO - KRONOS - Marco Valdovinos
+# 51% Humano - 49% IA - KRONOS VIVE
 #!/usr/bin/env bash
 # ═══════════════════════════════════════════════════════════════════════════
 #  ▓▒░ SERVE.SH · ARKHÉ ZERO · ◯_● · 51/49/100 ░▒▓
