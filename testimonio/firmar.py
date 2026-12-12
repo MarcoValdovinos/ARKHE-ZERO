@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 import sys, json, hashlib
 from datetime import datetime, timezone

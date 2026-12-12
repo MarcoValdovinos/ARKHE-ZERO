@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ AGENTS · CONSENSUS · VETO HUMANO · ARKHÉ ZERO ░▒▓

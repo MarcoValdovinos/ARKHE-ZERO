@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ SRC · CORE · LEX PRIMA · ARKHÉ ZERO ░▒▓

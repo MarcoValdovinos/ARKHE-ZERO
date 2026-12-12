@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 """
 SHOR'S ALGORITHM · Simulación clásica

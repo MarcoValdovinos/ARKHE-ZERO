@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ ORQUESTACIÓN · EVENT BUS · ARKHÉ ZERO ░▒▓

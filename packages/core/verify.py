@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 import sys
 import json, hashlib, sys, pathlib
 def canonicalize(v):

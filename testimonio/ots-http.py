@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 import sys, hashlib, urllib.request, urllib.error
 from pathlib import Path

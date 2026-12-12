@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 """Valida el Contrato de Atribución KRONOS contra el schema JSON."""
 import json

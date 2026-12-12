@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/bin/sh
 SELLOS="$HOME/arkhe-zero/testimonio/sellos"
 LOG="$HOME/arkhe-zero/logs/ancla.log"

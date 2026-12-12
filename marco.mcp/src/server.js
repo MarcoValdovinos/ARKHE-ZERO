@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════
  *  ▓▒░ MARCO.MCP · SERVER CORE · ARKHÉ ZERO ░▒▓

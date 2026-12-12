@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ SRC · REGISTRY · CO-AUTORÍA · ARKHÉ ZERO ░▒▓

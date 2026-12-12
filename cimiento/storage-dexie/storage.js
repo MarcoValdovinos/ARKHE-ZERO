@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CIMIENTO · STORAGE DEXIE · INDEXEDDB · ARKHÉ ZERO ░▒▓

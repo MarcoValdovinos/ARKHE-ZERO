@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · SLH-DSA-SHAKE-256s · FIRMA LARGO PLAZO · ARKHÉ ZERO ░▒▓

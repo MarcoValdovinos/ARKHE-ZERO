@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 """API de escaneo real · Python sockets · puerto 5001"""
 import json, socket, subprocess

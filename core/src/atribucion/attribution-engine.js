@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CORE · ATRIBUCIÓN · ATTRIBUTION ENGINE · ARKHÉ ZERO ░▒▓

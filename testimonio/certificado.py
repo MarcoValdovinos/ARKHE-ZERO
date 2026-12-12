@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 """Genera certificado HTML con las tres pruebas. Sin dependencias."""
 import sys, json, re

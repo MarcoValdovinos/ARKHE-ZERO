@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 """
 ═══════════════════════════════════════════════════════════════════════════
  ▓▒░ SDK · PYTHON · AGENTS · ARKHÉ ZERO · ◯_● ░▒▓

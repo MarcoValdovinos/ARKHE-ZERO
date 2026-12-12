@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 """Test de integridad del chain.log según ARKHE-chain-v1."""
 import hashlib, json, sys

@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ ANALYTICS.JS · PRIVACY-FIRST · ARKHÉ ZERO · ◯_● ░▒▓

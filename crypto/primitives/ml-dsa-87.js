@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · ML-DSA-87 · FIRMA POST-CUÁNTICA · ARKHÉ ZERO ░▒▓

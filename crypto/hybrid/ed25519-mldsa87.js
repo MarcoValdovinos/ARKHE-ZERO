@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · FIRMA HÍBRIDA · ED25519 + ML-DSA-87 · ARKHÉ ZERO ░▒▓

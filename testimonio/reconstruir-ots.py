@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 """Reconstruye un .ots completo desde el response crudo del calendario."""
 import sys, hashlib

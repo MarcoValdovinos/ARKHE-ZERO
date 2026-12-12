@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · HÍBRIDO · RSA-4096 + ML-KEM-1024 · ARKHÉ ZERO ░▒▓

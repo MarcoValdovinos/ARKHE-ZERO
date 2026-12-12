@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CERTIFICACIÓN · MANIFEST INTEGRIDAD · ARKHÉ ZERO ░▒▓

@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · HÍBRIDO · X25519 + ML-KEM-768 · ARKHÉ ZERO ░▒▓

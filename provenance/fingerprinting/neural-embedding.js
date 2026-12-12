@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ PROVENANCE · FINGERPRINTING · NEURAL EMBEDDING · ARKHÉ ZERO ░▒▓

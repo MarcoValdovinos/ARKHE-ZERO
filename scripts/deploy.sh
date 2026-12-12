@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env bash
 # ═══════════════════════════════════════════════════════════════
 #  ▓▒░ DEPLOY.SH · ARKHÉ ZERO · ◯_● · 51/49/100 ░▒▓

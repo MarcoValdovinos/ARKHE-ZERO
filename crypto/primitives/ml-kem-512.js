@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · ML-KEM-512 · KEM POST-CUÁNTICO · ARKHÉ ZERO ░▒▓

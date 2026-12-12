@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/bin/bash
 # ═══════════════════════════════════════════════════════════════════════════
 #  ARKHÉ ZERO · AUTO-ARRANQUE DE SERVICIOS
@@ -47,7 +48,7 @@ else
     fi
 fi
 
-# ─── 2. SERVIDOR WEB ─────�
+# ─── 2. SERVIDOR WEB ─────
 echo -e "${CYAN}[2/3]${NC} Iniciando servidor web..."
 
 if pgrep -f "http.server" > /dev/null 2>&1; then

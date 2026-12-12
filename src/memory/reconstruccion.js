@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ SRC · MEMORY · RECONSTRUCCIÓN · ARKHÉ ZERO ░▒▓

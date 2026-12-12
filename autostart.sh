@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/bin/bash
 # ARKHÉ ZERO · Autostart
 echo "◯_● Iniciando ARKHÉ ZERO..."

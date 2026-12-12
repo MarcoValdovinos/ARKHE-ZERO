@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ SRC · REGISTRY · DOBLE FIRMA · ARKHÉ ZERO ░▒▓

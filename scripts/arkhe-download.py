@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 import urllib.request
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup

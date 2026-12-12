@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CORE · ATRIBUCIÓN · DISPUTE RESOLVER · ARKHÉ ZERO ░▒▓

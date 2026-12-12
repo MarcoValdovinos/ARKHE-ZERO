@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · DOWNGRADE DETECTOR · CENTINELA · ARKHÉ ZERO ░▒▓

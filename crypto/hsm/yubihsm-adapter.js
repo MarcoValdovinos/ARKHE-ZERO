@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · HSM · YUBIHSM 2 ADAPTER · ARKHÉ ZERO ░▒▓

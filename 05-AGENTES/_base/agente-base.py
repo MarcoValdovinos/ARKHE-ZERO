@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 """
 ═══════════════════════════════════════════════════════════════════════════
  ▓▒░ 05-AGENTES · AGENTE BASE · ARKHÉ ZERO ░▒▓

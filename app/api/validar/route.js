@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 import { NextResponse } from "next/server";
 import { firmarPQC, validarSello } from "../../../lib/qv-pqc.js";
 

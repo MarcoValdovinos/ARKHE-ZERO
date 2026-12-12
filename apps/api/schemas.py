@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 """
 ═══════════════════════════════════════════════════════════════════════════
  ▓▒░ API · SCHEMAS · ARKHÉ ZERO · ◯_● ░▒▓

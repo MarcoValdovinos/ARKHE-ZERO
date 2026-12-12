@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CORE · ATRIBUCIÓN · RIGHTS MANAGER · ARKHÉ ZERO ░▒▓

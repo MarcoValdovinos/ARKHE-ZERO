@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ AGENTES · CULTURALES · CLASE BASE · ARKHÉ ZERO ░▒▓

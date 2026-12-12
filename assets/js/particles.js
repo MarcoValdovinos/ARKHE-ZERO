@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /* ═══════════════════════════════════════════════════════════════
    ARKHÉ ZERO · CAMPO DE PARTÍCULAS
    Fondo animado compartido por todas las páginas

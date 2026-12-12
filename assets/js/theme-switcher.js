@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ THEME-SWITCHER.JS · ARKHÉ ZERO · ◯_● ░▒▓

@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════
  *  ▓▒░ MARCO.MCP · TESTS · ADAPTERS ░▒▓

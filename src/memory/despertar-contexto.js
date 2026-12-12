@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ SRC · MEMORY · DESPERTAR CONTEXTO · ARKHÉ ZERO ░▒▓

@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/usr/bin/env python3
 """arkhe-status.py — Estado mínimo del nodo."""
 import socket

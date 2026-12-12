@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CRYPTO · SIGN · OPERACIÓN UNIFICADA · ARKHÉ ZERO ░▒▓

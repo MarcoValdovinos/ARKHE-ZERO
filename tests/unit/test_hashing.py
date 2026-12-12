@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 """
 ═══════════════════════════════════════════════════════════════════════════
  ▓▒░ TEST · HASHING · ARKHÉ ZERO · ◯_● ░▒▓

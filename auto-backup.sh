@@ -1,3 +1,4 @@
+# ARKHE-ZERO - KRONOS - Marco Valdovinos
 #!/bin/bash
 # ═══════════════════════════════════════════════════════════════════════════
 #  ARKHÉ ZERO · AUTO-BACKUP CON ROTACIÓN INTELIGENTE

@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /* ═══════════════════════════════════════════════════════════════
    ARKHÉ ZERO · HUB LOGIC
    Interacciones específicas del index raíz

@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ CIMIENTO · CRIPTO-CORE · FACADE UNIFICADA · ARKHÉ ZERO ░▒▓

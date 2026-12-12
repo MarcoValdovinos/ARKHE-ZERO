@@ -1,3 +1,4 @@
+// ARKHE-ZERO - KRONOS - Marco Valdovinos
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ AGENTS · CONSENSUS · BYZANTINE FAULT TOLERANCE · ARKHÉ ZERO ░▒▓
