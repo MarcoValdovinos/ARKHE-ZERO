@@ -6,9 +6,9 @@
  * ═══════════════════════════════════════════════════════════════════════════
  */
 
-import { hkdf } from '@noble/hashes/hkdf';
-import { sha3_512 } from '@noble/hashes/sha3';
-import { utf8ToBytes, bytesToHex } from '@noble/hashes/utils';
+import { hkdf } from '@noble/hashes/hkdf.js';
+import { sha3_512 } from '@noble/hashes/sha3.js';
+import { utf8ToBytes, bytesToHex } from '@noble/hashes/utils.js';
 
 export const ALG = 'HKDF-SHA3-512';
 export const RFC = 'RFC 5869';

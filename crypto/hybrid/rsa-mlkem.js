@@ -9,7 +9,7 @@
 
 import * as mlKem from '../primitives/ml-kem-1024.js';
 import { sha3_512 } from '../primitives/sha3-512.js';
-import { concatBytes, utf8ToBytes } from '@noble/hashes/utils';
+import { concatBytes, utf8ToBytes } from '@noble/hashes/utils.js';
 
 export const ALG = 'RSA-4096+ML-KEM-1024';
 export const SEAL = '◯_● · 51/49/100';

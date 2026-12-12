@@ -10,7 +10,7 @@
 import { x25519 } from '@noble/curves/ed25519';
 import * as mlKem from '../primitives/ml-kem-768.js';
 import { sha3_512 } from '../primitives/sha3-512.js';
-import { concatBytes } from '@noble/hashes/utils';
+import { concatBytes } from '@noble/hashes/utils.js';
 
 export const ALG = 'X25519+ML-KEM-768';
 export const SEAL = '◯_● · 51/49/100';

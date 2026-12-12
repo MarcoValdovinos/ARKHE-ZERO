@@ -7,7 +7,7 @@
  */
 
 import { sha3_512 } from '../../crypto/primitives/sha3-512.js';
-import { hkdf } from '@noble/hashes/hkdf';
+import { hkdf } from '@noble/hashes/hkdf.js';
 
 export const SEAL = '◯_● · 51/49/100';
 export const DIMENSIONS = 384;
