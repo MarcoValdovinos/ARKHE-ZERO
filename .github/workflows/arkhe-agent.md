@@ -10,7 +10,7 @@ safe-outputs:
   create-issue:
   create-pull-request:
 engine: copilot
-model: gpt-6.1-sol
+model: claude-haiku-5.5
 ---
 
 # Agente Auditor de ARKHE-ZERO
