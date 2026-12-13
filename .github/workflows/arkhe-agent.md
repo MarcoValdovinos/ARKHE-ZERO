@@ -10,7 +10,7 @@ safe-outputs:
   create-issue:
   create-pull-request:
 engine: copilot
-model: gpt-5-mini
+model: gpt-6.1-terra
 ---
 
 # Agente Auditor de ARKHE-ZERO
