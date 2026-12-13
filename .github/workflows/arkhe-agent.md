@@ -10,7 +10,7 @@ safe-outputs:
   create-issue:
   create-pull-request:
 engine: copilot
-model: sonnet
+model: claude-sonnet-5.5
 ---
 
 # Agente Auditor de ARKHE-ZERO
