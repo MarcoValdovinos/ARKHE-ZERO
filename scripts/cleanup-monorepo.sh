@@ -1,3 +1,4 @@
+# ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA
 #!/usr/bin/env bash
 set -euo pipefail
 echo "ARKHE-ZERO cleanup dry-run - no borra nada sin --apply"

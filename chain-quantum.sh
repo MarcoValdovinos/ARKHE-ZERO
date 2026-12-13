@@ -1,3 +1,4 @@
+# ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA
 #!/data/data/com.termux/files/usr/bin/bash
 FILE=$1
 if [ -z "$FILE" ]; then echo "Uso: ./chain-quantum.sh ~/tmp/doc.pdf"; exit 1; fi

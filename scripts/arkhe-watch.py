@@ -1,3 +1,4 @@
+# ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA
 #!/usr/bin/env python3
 import urllib.request
 from bs4 import BeautifulSoup
