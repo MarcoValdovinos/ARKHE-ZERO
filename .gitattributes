@@ -49,3 +49,5 @@ package-lock.json  linguist-generated=true
 dist/*             linguist-generated=true
 
 # ◯_● · 51/49/100 · KRONOS
+
+.github/workflows/*.lock.yml linguist-generated=true
