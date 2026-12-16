@@ -1,6 +1,6 @@
+#!/usr/bin/env node
 // ARKHE-ZERO - KRONOS - Marco Valdovinos
 // 51% Humano - 49% IA - KRONOS VIVE
-#!/usr/bin/env node
 /**
  * ═══════════════════════════════════════════════════════════════════
  *  ▓▒░ MARCO.MCP · ENTRY POINT · ARKHÉ ZERO ░▒▓
